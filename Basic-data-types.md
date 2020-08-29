@@ -1,3 +1,3 @@
 Volant has 11 basic types, `u8`, `u16`, `u32`, `u64`, `i8`, `i16`, `i32`, `i64`, `f32`, `f64` and `bool`. `u<size>` represent an unsigned integer of `size` bits, `i<size>` represents a signed integer of `size` bits and `f<size>` represents a floating point number of `size` bits. `bool` represents Boolean values (`true` and `false`).
 
-See vectors, maps, functions, arrays, and pointers for more on types.
+See vectors, maps, [functions](https://github.com/volantlang/volant/wiki/Functions), arrays, pointers, and mutability for more on types.
