@@ -1,4 +1,3 @@
-# The idea behind Volant
 Volant is a general-purpose data-oriented high-level programming language with a focus on speed, power, synchronicity, and parallelism. Volant is designed with simplicity in mind, allowing both low-level and high-level features with simple and easy to use syntax.
 Volant is transpiled to c with no or a very thin layer of abstraction over the code you write, which makes it as fast as c in almost all cases.
 
