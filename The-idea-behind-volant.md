@@ -17,4 +17,4 @@ Error handling is very important for a programming language. While having compil
 
 Lastly, Volant is not very easy to master, but the power it gives to the users, along with such simplicity, is unmatched.
 
-> Note: async/await, concurrency primitives, maps, and debug build are not yet implemented but we're working really hard to implement them as fast as we can.
+> Note: async/await, concurrency primitives, maps, and debug build are not yet implemented but we're working really hard to implement them as soon as possible.
