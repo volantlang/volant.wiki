@@ -86,5 +86,9 @@ for i < 100 { // use for loop as while loop
     // do stuff
     ++i;
 }
+
+for { // create an infinite loop
+    // do stuff
+}
 ```
 `break` and `continue` work just like c.
