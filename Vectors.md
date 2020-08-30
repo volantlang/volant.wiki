@@ -21,5 +21,5 @@ vector = (vec type){el1, el2, el3, el4};
 * `vector.push(value)` appends `value` to the end of the vector.
 * `vector.pop()` removes and returns the last value of the vector.
 * `vector.clone()` creates and returns a copy of the vector.
-* `vector.concat(anotherVector)` appends all elements of `anotherVector` to the end of `vector`.
+* `vector.concat(anotherVector)` appends all elements of `anotherVector` to the end of `vector`. Both vectors must have the same type.
 * `vector.free()` frees the vector from the heap. It is not necessary to manually free vectors because Volant also has garbage collection.
