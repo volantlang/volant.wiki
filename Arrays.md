@@ -43,4 +43,4 @@ func main() i32 {
 ```
 Variables of any arbitrary number of dimensions and length are allowed in Volant, but variable-length arrays, i.e, arrays whose length cannot be determined during compile-time, are not allowed. However, you can use the heap to create arrays of variable length. Functions are also not allowed to return arrays.
 
-> Note: The `$` syntax for using c APIs is going to be depreciated soon (see https://github.com/volantlang/volant/issues/1), it's highly unrecommended to depend on it.
+> Note: The `$` syntax for using c APIs is going to be depreciated soon (see https://github.com/volantlang/volant/issues/1), it's highly recommended to not depend on it.
