@@ -66,4 +66,25 @@ case 1:
 ```
 
 ## Loops
-eh I'll write it later
+```volant
+for [optional statement;][optional condition [;optional statement]] { 
+    // do stuff
+}
+```
+Example:
+```volant
+for i := 0; i < 100; ++i { // good old c-style for loop
+    // do stuff
+}
+
+for i := 0; i < 100 { // omit loop statement and semicolon
+    // do stuff
+}
+
+i := 0
+for i < 100 { // use for loop as while loop
+    // do stuff
+    ++i;
+}
+```
+`break` and `continue` work just like c.
