@@ -40,7 +40,7 @@ strct.a; // 200
 The default properties are only given when the struct is initialized. A non-initialized struct will have some garbage value even in properties with default values specified.
 
 ## Methods
-Since functions in Volant are expressions, you can define them in structs.
+Since functions in Volant are expressions, you can use them in structs as,
 ```volant
 struct TestStruct {
     function := func () i32 {
