@@ -51,7 +51,7 @@ struct TestStruct {
 strct := (TestStruct){};
 strct.function(); // 0
 ```
-While these functions work like methods, they are **NOT** methods in Volant.
+While these functions seem like methods, they are **NOT** methods in Volant.
 
 Struct methods should be defined using the function declaration syntax.
 ```volant
