@@ -1,5 +1,4 @@
- An array is a collection of data items, all of the same types, accessed using a common name.
-`[size] type` represents an array of size `size` and element type `type`.
+An array is a collection of data items, all of the same types, accessed using a common name.
 
 ## Usage
 
