@@ -11,7 +11,7 @@ Volant does not have an official release yet. However, you can use the volant so
 * [Variables](https://github.com/volantlang/volant/wiki/Variables)
 * [Basic data types](https://github.com/volantlang/volant/wiki/Basic-data-types)
 * [Functions](https://github.com/volantlang/volant/wiki/Functions)
-* Control flow
+* [Control flow](https://github.com/volantlang/volant/wiki/Control-Flow)
 * [Pointers](https://github.com/volantlang/volant/wiki/Pointers)
 * [Arrays](https://github.com/volantlang/volant/wiki/Arrays)
 * [Heap](https://github.com/volantlang/volant/wiki/Heap)
