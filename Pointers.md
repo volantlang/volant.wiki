@@ -22,4 +22,4 @@ var2 := *ptr; // create var2 of value ptr points to
 Pointers are numbers, so all number operations are valid on pointers. For example, `*(ptr + x)` gives the value stored at `ptr+x` memory address.
 
 ***
-See heap for more on pointers.
+See [heap](https://github.com/volantlang/volant/wiki/Heap) for more on pointers.
