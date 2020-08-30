@@ -1,3 +1,4 @@
+A vector is a linear data structure used for storing a group of data with dynamic length.
 
 ## Type signature
 Vectors have type `vec type`.
@@ -21,6 +22,4 @@ vector = (vec type){el1, el2, el3, el4};
 * `vector.pop()` removes and returns the last value of the vector.
 * `vector.clone()` creates and returns a copy of the vector.
 * `vector.concat(anotherVector)` appends all elements of `anotherVector` to the end of `vector`.
-
-## Freeing a vector
-`vector.free()` frees the vector from the heap. It is not necessary to manually free vectors because Volant also has garbage collection.
+* `vector.free()` frees the vector from the heap. It is not necessary to manually free vectors because Volant also has garbage collection.
