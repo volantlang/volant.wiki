@@ -16,7 +16,7 @@ Volant does not have an official release yet. However, you can use the volant so
 * [Arrays](https://github.com/volantlang/volant/wiki/Arrays)
 * [Heap](https://github.com/volantlang/volant/wiki/Heap)
 * [Vectors](https://github.com/volantlang/volant/wiki/Vectors)
-* Maps
+* [Maps](https://github.com/volantlang/volant/wiki/Maps)
 * [Enums](https://github.com/volantlang/volant/wiki/Enums)
 * [Structs](https://github.com/volantlang/volant/wiki/Structs)
 * [Tuples](https://github.com/volantlang/volant/wiki/Tuples)
