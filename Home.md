@@ -1,7 +1,6 @@
 Welcome to the volant wiki!
 
 Check out https://github.com/volantlang/volant/wiki/The-idea-behind-volant for an introduction to Volant.
-This wiki will help you set up and learn Volant.
 
 ## Installing Volant
 Volant does not have an official release yet. However, you can use the volant source code to build the executable, https://github.com/volantlang/volant/wiki/Building-Volant-from-source .
@@ -21,3 +20,5 @@ Volant does not have an official release yet. However, you can use the volant so
 * [Structs](https://github.com/volantlang/volant/wiki/Structs)
 * [Tuples](https://github.com/volantlang/volant/wiki/Tuples)
 * [Unions](https://github.com/volantlang/volant/wiki/Unions)
+* [Promises](https://github.com/volantlang/volant/wiki/Promises)
+* [Closures](https://github.com/volantlang/volant/wiki/Closures)
