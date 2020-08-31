@@ -21,4 +21,5 @@ Volant does not have an official release yet. However, you can use the volant so
 * [Tuples](https://github.com/volantlang/volant/wiki/Tuples)
 * [Unions](https://github.com/volantlang/volant/wiki/Unions)
 * [Promises](https://github.com/volantlang/volant/wiki/Promises)
+* [Mutability](https://github.com/volantlang/volant/wiki/Mutability)
 * [Closures](https://github.com/volantlang/volant/wiki/Closures)
