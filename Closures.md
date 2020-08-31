@@ -51,7 +51,7 @@ func main() i32 {
 }
 ```
 
-### Mutating the outer scope's variables
+### Mutating outer scope's variables
 Variables of the outer scope can be made mutable by using the `capture` flag with the variable type.
 ```volant
 import "callback.vo";
