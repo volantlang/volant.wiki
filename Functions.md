@@ -28,7 +28,7 @@ function: func (typ1, type2) = func (arg1: type1, arg2: type2) {
 ```
 
 ***
-Volant also provides one more way of declaring functions,
+Volant provides one more way of declaring functions,
 ```volant
 func name(arg1: type1, arg2: type2) returnType {
     //do stuff
