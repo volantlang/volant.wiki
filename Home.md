@@ -2,8 +2,6 @@ Welcome to the volant wiki!
 
 Check out https://github.com/volantlang/volant/wiki/The-idea-behind-volant for an introduction to Volant.
 
-> Note: The docs are completely outdated. Volant design has changed a lot since the repl.it lang jam, but not the docs.
-
 ## Installing Volant
 Volant does not have an official release yet. However, you can use the volant source code to build the compiler executable, https://github.com/volantlang/volant/wiki/Building-Volant-from-source .
 
@@ -25,3 +23,6 @@ Volant does not have an official release yet. However, you can use the volant so
 * [Promises](https://github.com/volantlang/volant/wiki/Promises)
 * [Mutability](https://github.com/volantlang/volant/wiki/Mutability)
 * [Closures](https://github.com/volantlang/volant/wiki/Closures)
+
+
+> Note: The docs are totally outdated. Volant design has changed a lot since the repl.it lang jam, but not the docs.
