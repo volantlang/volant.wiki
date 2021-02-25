@@ -3,7 +3,7 @@ Welcome to the volant wiki!
 Check out https://github.com/volantlang/volant/wiki/The-idea-behind-volant for an introduction to Volant.
 
 ## Installing Volant
-Volant does not have an official release yet. However, you can use the volant source code to build the executable, https://github.com/volantlang/volant/wiki/Building-Volant-from-source .
+Volant does not have an official release yet. However, you can use the volant source code to build the compiler executable, https://github.com/volantlang/volant/wiki/Building-Volant-from-source .
 
 ### Contents
 * [Hello World](https://github.com/volantlang/volant/wiki/Hello-World)
